@@ -1,0 +1,6 @@
+segment,recommended_action,measurement,priority
+New customers,"Onboarding check-ins, setup assistance, first-90-day support",Track 30/60/90-day engagement and cohort churn,High
+High-charge month-to-month,"Value review, plan-fit discussion, tailored retention support","Track offer acceptance, save rate, and post-contact churn",High
+Month-to-month customers,Explain annual-plan benefits; voluntary plan review,Track conversion to longer contracts and 90-day retention,High
+Developing customers,Monitor service experience and provide relevant education,Track complaint resolution and cohort churn,Medium
+Established customers,Loyalty recognition and renewal check-ins,Track renewal rate and customer satisfaction,Maintain

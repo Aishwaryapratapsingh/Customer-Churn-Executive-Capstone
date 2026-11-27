@@ -1,0 +1,4 @@
+risk_band,customers,observed_churn_rate_pct,avg_score
+High,63,60.3,68.89
+Medium,206,37.4,40.15
+Low,131,18.3,9.05
